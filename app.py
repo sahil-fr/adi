@@ -70,7 +70,7 @@ logging.basicConfig(
 )
 log = logging.getLogger("ig-monitor")
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8951511836:AAF7nYRa_0-MVK9iawERxaiagS4WShd0ah0").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
 if not BOT_TOKEN:
     raise SystemExit(
         "BOT_TOKEN is missing. Put BOT_TOKEN=... in a .env file next to arc.py "
@@ -126,7 +126,7 @@ MAX_CONCURRENCY = max(1, int(os.getenv("MAX_CONCURRENCY", "2")))
 RATE_LIMIT_COOLDOWN = max(15, int(os.getenv("RATE_LIMIT_COOLDOWN", "90")))
 BUY_SUBSCRIPTION_URL = "https://t.me/rvmafia"
 CONTACT_ADMIN_URL = "https://t.me/rvmafia"
-BRIGHTDATA_API_TOKEN = os.getenv("BRIGHTDATA_API_TOKEN", os.getenv("BRIGHTDATA_API_KEY", "c06f4721-a0e3-4a66-b52a-9ea08890d26c")).strip()
+BRIGHTDATA_API_TOKEN = os.getenv("BRIGHTDATA_API_TOKEN", os.getenv("BRIGHTDATA_API_KEY", "")).strip()
 BRIGHTDATA_DATASET_ID = "gd_l1vikfch901nx3by4"
 BRIGHTDATA_SCRAPE_URL = (
     "https://api.brightdata.com/datasets/v3/scrape"
