@@ -1,8 +1,0 @@
-
-python-telegram-bot
-telethon
-aiohttp
-requests
-flask
-pillow
-python-dotenv
